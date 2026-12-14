@@ -124,7 +124,6 @@ button:disabled { opacity: 0.4; cursor: not-allowed; }
   border: 1px solid var(--border); background: var(--bg); color: var(--text);
 }
 .quick { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-top: 8px; }
-.quick-clear { color: var(--ng); }
 .quick button { flex: 1; padding: 10px 0; border-radius: 8px; border: 1px solid var(--border); background: var(--bg); font-size: 13px;  }
 .change { margin-top: 12px; text-align: center; font-size: 30px; font-weight: 700; color: var(--ok); }
 .change.short { color: var(--ng); }
@@ -163,3 +162,4 @@ button:disabled { opacity: 0.4; cursor: not-allowed; }
 .kv { display: flex; justify-content: space-between; padding: 6px 0; }
 .kv.ok b { color: var(--ok); }
 .kv.ng b { color: var(--ng); }
+.quick button.quick-clear { color: var(--ng); }
