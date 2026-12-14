@@ -9,7 +9,7 @@ interface Props {
   setCart: Dispatch<SetStateAction<Record<string, number>>>;
 }
 
-const QUICK_AMOUNTS = [1000, 2000, 5000, 10000];
+const QUICK_AMOUNTS = [500, 1000, 2000, 5000, 10000];
 
 export default function RegisterTab({ state, setState, cart, setCart }: Props) {
   const [checkout, setCheckout] = useState(false);
