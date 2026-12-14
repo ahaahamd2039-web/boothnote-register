@@ -88,6 +88,7 @@ export default function RegisterTab({ state, setState, cart, setCart }: Props) {
       {checkout && (
         <div className="sheet-back" onClick={e => { if (e.target === e.currentTarget) setCheckout(false); }}>
           <div className="sheet">
+            <div className="sheet-body">
             <div className="sheet-title">お会計</div>
             <ul className="lines">
               {plan.listings.filter(l => cart[l.listing_id]).map(l => (
@@ -127,6 +128,7 @@ export default function RegisterTab({ state, setState, cart, setCart }: Props) {
               </div>
             )}
 
+            </div>
             <div className="sheet-actions">
               <button className="btn-ghost" onClick={() => setCheckout(false)}>戻る</button>
               <button className="btn-primary" disabled={count === 0 || (change !== null && change < 0)} onClick={confirm}>
