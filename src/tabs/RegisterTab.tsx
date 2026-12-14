@@ -9,7 +9,7 @@ interface Props {
   setCart: Dispatch<SetStateAction<Record<string, number>>>;
 }
 
-const QUICK_AMOUNTS = [500, 1000, 2000, 5000, 10000];
+const QUICK_AMOUNTS = [500, 1000, 5000, 10000];
 
 export default function RegisterTab({ state, setState, cart, setCart }: Props) {
   const [checkout, setCheckout] = useState(false);
@@ -118,8 +118,9 @@ export default function RegisterTab({ state, setState, cart, setCart }: Props) {
             <div className="quick">
               <button onClick={() => setReceived(String(total))}>ちょうど</button>
               {QUICK_AMOUNTS.map(a => (
-                <button key={a} onClick={() => setReceived(String(a))}>{a.toLocaleString()}</button>
+                <button key={a} onClick={() => setReceived(String((receivedNum ?? 0) + a))}>+{a.toLocaleString()}</button>
               ))}
+              <button className="quick-clear" onClick={() => setReceived('')}>クリア</button>
             </div>
 
             {change !== null && (

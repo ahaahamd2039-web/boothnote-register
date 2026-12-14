@@ -123,8 +123,9 @@ button:disabled { opacity: 0.4; cursor: not-allowed; }
   width: 100%; padding: 12px; font-size: 20px; border-radius: 10px;
   border: 1px solid var(--border); background: var(--bg); color: var(--text);
 }
-.quick { display: flex; gap: 6px; margin-top: 8px; }
-.quick button { flex: 1; padding: 10px 0; border-radius: 8px; border: 1px solid var(--border); background: var(--bg); font-size: 13px; }
+.quick { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-top: 8px; }
+.quick-clear { color: var(--ng); }
+.quick button { flex: 1; padding: 10px 0; border-radius: 8px; border: 1px solid var(--border); background: var(--bg); font-size: 13px;  }
 .change { margin-top: 12px; text-align: center; font-size: 30px; font-weight: 700; color: var(--ok); }
 .change.short { color: var(--ng); }
 .sheet-actions {
